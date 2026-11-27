@@ -1,0 +1,12 @@
+python-telegram-bot>=21
+gspread>=6
+google-genai
+pytesseract
+Pillow
+pdfplumber
+pydantic>=2
+python-dotenv
+pymupdf
+opencv-python
+numpy
+pandas

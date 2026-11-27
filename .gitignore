@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+credentials/
+*service_account*.json
+*credentials*.json
+data/
+debug/
+.vscode/
+tes_bni.py
+tes_bri.py
